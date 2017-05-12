@@ -1,3 +1,6 @@
+Welcome to the Project Pallor wiki!
+
+# Version History
 #### Patch 0.1.3
 * [Notes](Version-0.1.3)
     ###### Released 05/12/2017
