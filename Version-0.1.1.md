@@ -1,4 +1,3 @@
-# Version 0.1.1
 ###### Release date: 05/10/2017
 ### Patch Notes
 * **General**
