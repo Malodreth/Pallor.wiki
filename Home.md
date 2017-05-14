@@ -1,4 +1,4 @@
-Welcome to the Project Pallor wiki!
+Welcome to the Pallor wiki!
 
 ## To-dos
 All project goals and ideas will be listed here:
