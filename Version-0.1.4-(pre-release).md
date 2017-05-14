@@ -1,4 +1,3 @@
-# Version 0.1.4 
 ###### Release date: 05/14/2017
 
 * **General**
