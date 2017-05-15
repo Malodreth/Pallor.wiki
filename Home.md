@@ -15,7 +15,7 @@ All project goals and ideas will be listed here:
 
 ## Version History
 #### Pre-release 0.1.4
-* [Notes](Version-0.1.4-(pre-release))
+* [Notes](Version-0.1.4-(prerelease))
     ###### Released 05/14/2017
 #### Patch 0.1.3
 * [Notes](Version-0.1.3)
